@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "subject": "Claude Projects",
+      "fact": "abre beta en Team y Enterprise; reparte migraciones de código en hilos paralelos",
+      "url": "https://x.com/claudeai/status/2127510153205608636"
+    },
+    {
+      "subject": "Clipstral",
+      "fact": "lanza pesos abiertos de 1.2B; lidera recuperación de imagen y video entre modelos de hasta 4B",
+      "url": "https://x.com/MistralAI/status/2127405079850271079"
+    },
+    {
+      "subject": "Qwen-Audio-3.1-Live",
+      "fact": "lanza un modelo de voz full-duplex en tiempo real con agentes y ejecución de tareas en paralelo",
+      "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688"
+    },
+    {
+      "subject": "Anthropic",
+      "fact": "publica un ataque teórico más rápido a ML-KEM y ML-DSA, sin amenaza práctica a las claves reales",
+      "url": "https://x.com/AnthropicAI/status/2127538548119339339"
+    }
+  ]
+}
