@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-02",
+  "items": [
+    {
+      "subject": "Ergo",
+      "fact": "lanza pesos abiertos de un MoE de 1,1 billones; uso comercial en hardware propio o Bedrock",
+      "url": "https://x.com/JeffBezos/status/2127828099622695164"
+    },
+    {
+      "subject": "GPT-6.2 Cyber",
+      "fact": "abre acceso anticipado en la API de OpenAI, Codex y Amazon Bedrock",
+      "url": "https://x.com/OpenAI/status/2127923202923860274"
+    },
+    {
+      "subject": "NVIDIA Nemotron 4",
+      "fact": "soporta agentes de código que trabajan durante días y, pronto, semanas",
+      "url": "https://x.com/nvidia/status/2127886337613427117"
+    },
+    {
+      "subject": "CellGemma",
+      "fact": "publica pesos Apache 2.0 que predicen cómo reaccionan las células humanas a los fármacos",
+      "url": "https://x.com/GoogleDeepMind/status/2127810443485851867"
+    }
+  ]
+}
