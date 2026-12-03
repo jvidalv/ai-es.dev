@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "subject": "Grok Build",
+      "fact": "integra la familia GPT 6 de OpenAI, con Astra y Sol 6.2",
+      "url": "https://x.com/build/status/2128274521883054094"
+    },
+    {
+      "subject": "Gemini 4 Live",
+      "fact": "llega a Google AI Studio y la Gemini Live API, con razonamiento opcional",
+      "url": "https://x.com/GoogleDeepMind/status/2128176059686248660"
+    },
+    {
+      "subject": "Claude",
+      "fact": "queda disponible en centros de datos propios a través de AWS AI Factories",
+      "url": "https://x.com/claudeai/status/2128280613883162826"
+    },
+    {
+      "subject": "GLM-5.4",
+      "fact": "llega a Mistral Cloud el día 0, con visión para capturas de UI y diagramas",
+      "url": "https://x.com/MistralAI/status/2128172448981885077"
+    }
+  ]
+}
