@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "items": [
+    {
+      "subject": "Qwen4-35B-A3B",
+      "fact": "lanza pesos abiertos Apache 2.0: MoE multimodal de 35B (3B activos) y 1M de contexto",
+      "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077"
+    },
+    {
+      "subject": "GitHub Copilot",
+      "fact": "conecta 17 servicios más con servidores MCP verificados, en vista previa para todos los planes",
+      "url": "https://x.com/github/status/2128591162822782983"
+    },
+    {
+      "subject": "MedGemma 2",
+      "fact": "lanza el modelo abierto multimodal para salud, en 26B MoE y E4B offline, sobre Gemma 4",
+      "url": "https://x.com/GoogleDeepMind/status/2128536778009108496"
+    },
+    {
+      "subject": "Crashtral",
+      "fact": "predice la trayectoria de un choque en segundos; 1.5B parámetros, pesos abiertos en enero",
+      "url": "https://x.com/MistralAI/status/2128490064321679480"
+    }
+  ]
+}
