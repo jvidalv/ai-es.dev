@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "subject": "Google Antigravity",
+      "fact": "lleva a la nube terminal, Git, más de 80 plugins, automatizaciones y /swarm",
+      "url": "https://x.com/antigravity/status/2129018695574077667"
+    },
+    {
+      "subject": "MiniMax M4",
+      "fact": "empata a Kimi K3.1 Pro con 47 en Intelligence Index a menos de la mitad de coste por tarea",
+      "url": "https://x.com/ArtificialAnlys/status/2128949346867843393"
+    },
+    {
+      "subject": "NVIDIA NIM",
+      "fact": "publica perfiles validados para 37 modelos abiertos, con hasta el doble de throughput por GPU",
+      "url": "https://x.com/NVIDIAAI/status/2129009645079695859"
+    },
+    {
+      "subject": "Anthropic",
+      "fact": "publica su curva de loss de preentrenamiento y un estudio para medir el ritmo de la frontera",
+      "url": "https://x.com/AnthropicAI/status/2128932614069444731"
+    }
+  ]
+}
