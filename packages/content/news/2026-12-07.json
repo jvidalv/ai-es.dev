@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "subject": "Gemini API",
+      "fact": "triplica todos los rate limits; entra en vigor esta mañana (PST)",
+      "url": "https://x.com/OfficialLoganK/status/2129753628911308925"
+    },
+    {
+      "subject": "Antigravity",
+      "fact": "muestra en ajustes el uso de la ventana de contexto y de la cuota",
+      "url": "https://x.com/_mohansolo/status/2129671417801441444"
+    },
+    {
+      "subject": "MFlashKV",
+      "fact": "publica en open source un motor NVMe de KV cache en SSD; 14,2 ms de mediana en 768 sesiones",
+      "url": "https://x.com/RyanLeeMiniMax/status/2129608621751505135"
+    }
+  ]
+}
