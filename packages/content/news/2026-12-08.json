@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "subject": "Copilot Fusion",
+      "fact": "elige modelo, flujo y esfuerzo de razonamiento por turno y lidera el Coding Agent Index",
+      "url": "https://x.com/github/status/2129988989159633268"
+    },
+    {
+      "subject": "Codex",
+      "fact": "lanza el plugin Capture: graba la app, edita el vídeo y genera demos para PRs",
+      "url": "https://x.com/OpenAIDevs/status/2130036423755780118"
+    },
+    {
+      "subject": "Ling-3.2-flash",
+      "fact": "libera pesos abiertos de un MoE multimodal con 560B, 25B activos y 1M de contexto",
+      "url": "https://x.com/AntLingAGI/status/2129983905034100982"
+    },
+    {
+      "subject": "Unreal Engine",
+      "fact": "lleva MCP a UEFN: agentes, Devices, Verse y depuración en partidas en vivo",
+      "url": "https://x.com/UnrealEngine/status/2129984708838895641"
+    }
+  ]
+}
