@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "subject": "Nano Banana 3",
+      "fact": "abre edición por capas, fondos transparentes y hasta 8K en Gemini, AI Studio y Flow",
+      "url": "https://x.com/GoogleDeepMind/status/2130347348953845824"
+    },
+    {
+      "subject": "Muse Ember 1.1",
+      "fact": "sale gratis hasta el 15 de diciembre en Muse Code y la API; luego a 0,07 $/M de entrada",
+      "url": "https://x.com/AIatMeta/status/2130332900449001661"
+    },
+    {
+      "subject": "Copilot Fusion Max",
+      "fact": "lidera Terminal-Bench-Science 0.1 con un 78,1 % de resolución",
+      "url": "https://x.com/github/status/2130398686069035060"
+    },
+    {
+      "subject": "OpenRouter",
+      "fact": "publica State of AI 2026: el precio por token cae un 84 % y los pesos abiertos llegan al 78 %",
+      "url": "https://x.com/OpenRouter/status/2130331829920207278"
+    }
+  ]
+}
