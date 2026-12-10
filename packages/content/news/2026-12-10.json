@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "subject": "Claude Explore",
+      "fact": "llega en beta a web y escritorio para reutilizar artefactos; Team y Enterprise tienen página propia",
+      "url": "https://x.com/claudeai/status/2130738235211129256"
+    },
+    {
+      "subject": "Nano Banana 3",
+      "fact": "devuelve SVG vectorial por capas en la Gemini API y en Flow",
+      "url": "https://x.com/GoogleDeepMind/status/2130701692882534741"
+    },
+    {
+      "subject": "GPT-6.2 Cyber",
+      "fact": "abre un servicio de escaneo de binarios a socios y llega a defensores en Daybreak",
+      "url": "https://x.com/gdb/status/2130834282784636951"
+    },
+    {
+      "subject": "Unreal Engine 5.9",
+      "fact": "abre la publicación de proyectos a la web en Preview",
+      "url": "https://x.com/UnrealEngine/status/2130801370626457663"
+    }
+  ]
+}
