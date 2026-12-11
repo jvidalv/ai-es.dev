@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "subject": "Claude Duet",
+      "fact": "sale de research preview y llega sin lista de espera a más de 150 países para Pro, Max, Ultra y Team",
+      "url": "https://x.com/claudeai/status/2131090969177334183"
+    },
+    {
+      "subject": "Gemini Transcribe 1",
+      "fact": "llega a la Gemini API junto a Transcribe Live 1, con hasta 8 horas de audio y 93 idiomas",
+      "url": "https://x.com/GoogleDeepMind/status/2131074195765227562"
+    },
+    {
+      "subject": "Unreal Engine 5.9",
+      "fact": "integra Unreal Assistant y Unreal Canvas para generar assets con agentes de IA en el proyecto",
+      "url": "https://x.com/UnrealEngine/status/2131063610181087325"
+    },
+    {
+      "subject": "Qwen-SVG",
+      "fact": "genera imagen, vídeo y audio como código SVG editable y ejecutable en el navegador",
+      "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007"
+    }
+  ]
+}
