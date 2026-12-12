@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "subject": "GPT-6.3 Astra",
+      "fact": "sale en ChatGPT Work, Codex y la API, con el triple de uso en Plus, Pro y Business",
+      "url": "https://x.com/OpenAI/status/2131466959531442389"
+    },
+    {
+      "subject": "Devin Bots",
+      "fact": "ya controlan portátiles, GPUs o contenedores propios al montar un outpost",
+      "url": "https://x.com/cognition/status/2131434978521055640"
+    },
+    {
+      "subject": "PSIVal",
+      "fact": "mide el valor a largo plazo de un agente personal en simulaciones de meses",
+      "url": "https://x.com/AIatMeta/status/2131450635992412449"
+    }
+  ]
+}
