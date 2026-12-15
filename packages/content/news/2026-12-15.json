@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "subject": "Skydive",
+      "fact": "controla el ordenador en ChatGPT de escritorio para macOS, en Pro y Business Premium",
+      "url": "https://x.com/OpenAI/status/2132557293476823050"
+    },
+    {
+      "subject": "DeepSeek-V4.1-Flash-1214",
+      "fact": "sale en Web, App y API, con pesos abiertos y llamadas de herramientas en paralelo",
+      "url": "https://x.com/deepseek_ai/status/2132452693746864478"
+    },
+    {
+      "subject": "Grok Bot",
+      "fact": "construye y despliega apps con hosting, base de datos e inicio de sesión",
+      "url": "https://x.com/bot/status/2132582066567123369"
+    },
+    {
+      "subject": "Gemini",
+      "fact": "lanza un agente gratuito en EE. UU., Canadá, Australia y Corea del Sur",
+      "url": "https://x.com/GeminiApp/status/2132521556450701476"
+    }
+  ]
+}
