@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "subject": "Gemini Decision 2",
+      "fact": "llega a la Decisions API con 120-170 ms y 0,10 $/1M de entrada (0 $ de salida)",
+      "url": "https://x.com/GoogleAIStudio/status/2132956308865523830"
+    },
+    {
+      "subject": "ChatGPT",
+      "fact": "supera los 25.000 plugins e introduce analíticas y WebMCP en las extensiones",
+      "url": "https://x.com/OpenAIDevs/status/2132935810953728406"
+    },
+    {
+      "subject": "Lyria 4",
+      "fact": "llega a la API de Gemini y a Flow Music; pistas de hasta 5 minutos con edición por stems",
+      "url": "https://x.com/GoogleDeepMind/status/2132898781733761348"
+    },
+    {
+      "subject": "Codex",
+      "fact": "reduce un 75 % la latencia al abrir un hilo, de 3,34 s a 0,87 s en macOS",
+      "url": "https://x.com/charliermarsh/status/2132941377189110236"
+    }
+  ]
+}
