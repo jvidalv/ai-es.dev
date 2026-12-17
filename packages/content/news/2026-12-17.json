@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "subject": "Gemini Live Duplex 1",
+      "fact": "llega a Google AI Studio y a la API; ve, oye y habla a la vez",
+      "url": "https://x.com/GoogleDeepMind/status/2133291643482599751"
+    },
+    {
+      "subject": "Gemini Titanium",
+      "fact": "sale como modelo frontier de ciberseguridad; 5 veces más bugs verificados en Chrome",
+      "url": "https://x.com/GoogleDeepMind/status/2133231054593167371"
+    },
+    {
+      "subject": "Muse Video 2",
+      "fact": "llega a Meta Model API con generación multiplano, extensión de vídeo y edición vídeo a vídeo",
+      "url": "https://x.com/AIatMeta/status/2133323393197887676"
+    },
+    {
+      "subject": "Claude for Outlook",
+      "fact": "queda disponible en todos los planes de pago, con control de cambios en Word",
+      "url": "https://x.com/claudeai/status/2133249367868092649"
+    }
+  ]
+}
