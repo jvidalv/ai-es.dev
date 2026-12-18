@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "subject": "Mistral 5",
+      "fact": "lanza Nano (95B/7B activos) y Flash (422B/24B) con pesos abiertos",
+      "url": "https://x.com/MistralAI/status/2133629913743663493"
+    },
+    {
+      "subject": "Claude",
+      "fact": "admite dictado por atajo en casi cualquier app de escritorio, en beta en Free, Pro, Max y Ultra",
+      "url": "https://x.com/claudeai/status/2133624240683589660"
+    },
+    {
+      "subject": "Muse Realtime Voice",
+      "fact": "llega a la Meta Model API para desarrolladores, speech-to-speech con backend agentic",
+      "url": "https://x.com/AIatMeta/status/2133626130967965841"
+    },
+    {
+      "subject": "Claude Platform",
+      "fact": "admite retención cero de datos (ZDR) para clientes elegibles, en beta pública",
+      "url": "https://x.com/claudeai/status/2133640163351777650"
+    }
+  ]
+}
