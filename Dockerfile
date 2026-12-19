@@ -1,4 +1,4 @@
-FROM oven/bun:1.4.2 AS bun
+FROM oven/bun:1.5.0 AS bun
 FROM node:24-bookworm-slim AS build
 COPY --from=bun /usr/local/bin/bun /usr/local/bin/bun
 WORKDIR /app
@@ -10,7 +10,7 @@ RUN bun install --frozen-lockfile
 COPY . .
 RUN bun run build
 
-FROM oven/bun:1.4.2-slim AS production
+FROM oven/bun:1.5.0-slim AS production
 WORKDIR /app
 ENV NODE_ENV=production
 COPY --from=build --chown=bun:bun /app/apps/web/dist ./dist

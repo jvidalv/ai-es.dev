@@ -22,7 +22,7 @@ Comunidad en español interesada en el desarrollo de software y videojuegos con 
 
 ## Desarrollo
 
-Bun 1.4.2 gestiona los workspaces, las dependencias y el servidor de producción. Node 24 ejecuta las herramientas de Vite+ 1.0. React y TypeScript estricto.
+Bun 1.5.0 gestiona los workspaces, las dependencias y el servidor de producción. Node 24 ejecuta las herramientas de Vite+ 1.0. React y TypeScript estricto.
 
 - `apps/web`: web, servidor, imágenes y generación de HTML y metadatos.
 - `packages/content`: publicaciones Markdown, resúmenes diarios de noticias, validación, tipos y lector de contenido. La web lo usa como `@ai-es/content` mediante `workspace:*`.
