@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "subject": "Muse Glimmer 1.5",
+      "fact": "lanza un modelo de 30B con pesos abiertos Apache 2.0 que corre en una GPU de consumo",
+      "url": "https://x.com/AIatMeta/status/2134035004175028414"
+    },
+    {
+      "subject": "Gemini Helium",
+      "fact": "queda disponible de forma general en GitHub Copilot para coding agéntico",
+      "url": "https://x.com/github/status/2134003867952034236"
+    },
+    {
+      "subject": "GPT-Live-1.2",
+      "fact": "llega a la API con vídeo full-duplex, screen sharing y 15 voces nuevas",
+      "url": "https://x.com/OpenAI/status/2133960979360985268"
+    },
+    {
+      "subject": "Skydive",
+      "fact": "ya controla el escritorio en Windows",
+      "url": "https://x.com/OpenAIDevs/status/2134039628982423836"
+    }
+  ]
+}
