@@ -25,7 +25,7 @@
     "verify:build": "bun run --filter @ai-es/web verify:build",
     "check": "bun run content && vp check",
     "test": "vp test run",
-    "typecheck": "bun run content && tsc -b"
+    "typecheck": "bun run content && bun check --no-script --force -b"
   },
   "devDependencies": {
     "@types/node": "^24.13.3",
