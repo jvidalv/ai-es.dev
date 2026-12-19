@@ -61,7 +61,7 @@ These commands map to their corresponding tools. For example, `vp dev --port 300
 
 ## Common Pitfalls
 
-- **Package management:** Use Bun for installs and workspace scripts. Vite+ remains the build/lint/test toolchain and requires Node 24; no global vp install is needed.
+- **Package management:** Use Bun for installs and workspace scripts. Vite+ remains the build, format and test toolchain and requires Node 24; no global vp install is needed. Linting and type-checking are Bun's built-ins (`bun run lint` reads `.oxlintrc.json`, `bun run typecheck`); `vp lint` and `vp check` do not read that file.
 - **Always use Vite commands to run tools:** Don't attempt to run `vp vitest` or `vp oxlint`. They do not exist. Use `vp test` and `vp lint` instead.
 - **Running scripts:** Vite+ commands take precedence over `package.json` scripts. If there is a `test` script defined in `scripts` that conflicts with the built-in `vp test` command, run it using `bun run test`.
 - **Do not install Vitest, Oxlint, Oxfmt, or tsdown directly:** Vite+ wraps these tools. They must not be installed directly. You cannot upgrade these tools by installing their latest versions. Always use Vite+ commands.

@@ -17,7 +17,9 @@ for (const file of files) {
 }
 const sourceFiles = files.filter((file) => /\.(ts|tsx)$/.test(file));
 if (sourceFiles.length) {
-  const lint = spawnSync("vp", ["lint", "--deny-warnings", ...sourceFiles], { stdio: "inherit" });
+  const lint = spawnSync("bun", ["lint", "--no-script", "--deny-warnings", ...sourceFiles], {
+    stdio: "inherit",
+  });
   if (lint.status !== 0) process.exit(1);
 }
 console.log("check:staged passed (check only; no files rewritten or staged)");

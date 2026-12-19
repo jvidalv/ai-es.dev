@@ -23,7 +23,8 @@
     "news:generate": "bun run --filter @ai-es/news generate",
     "news:discord": "bun run --filter @ai-es/news discord",
     "verify:build": "bun run --filter @ai-es/web verify:build",
-    "check": "bun run content && vp check",
+    "check": "bun run typecheck && vp fmt --check && bun run lint",
+    "lint": "bun lint --no-script --deny-warnings",
     "test": "vp test run",
     "typecheck": "bun run content && bun check --no-script --force -b"
   },

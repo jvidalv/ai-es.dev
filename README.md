@@ -206,7 +206,7 @@ Dominio: `ai-es.dev`. En Cloudflare, crear un CNAME `@` hacia el destino que mue
 
 Ver [AGENTS.md](AGENTS.md). Se adaptaron de Berrus los gates de comentarios, configuración Vite, archivos modificados, commit y push. El gate de reglas valida nombres, imports, re-exports y escapes de tipos con el AST de TypeScript. Los hooks no reescriben archivos ni añaden cambios al índice.
 
-`bun run check` genera el contenido y agrupa formato, lint y tipos. `bun run test` prueba la frontera de publicación, la limpieza de HTML y los vídeos. `bun run verify:build` comprueba HTML, metadatos y enlaces de la salida generada. GitHub Actions ejecuta gates, build y verificación en cada PR/push a main.
+`bun run check` genera el contenido y agrupa tipos (`bun check`), formato y lint (`bun lint`, reglas en `.oxlintrc.json`). `bun run test` prueba la frontera de publicación, la limpieza de HTML y los vídeos. `bun run verify:build` comprueba HTML, metadatos y enlaces de la salida generada. GitHub Actions ejecuta gates, build y verificación en cada PR/push a main.
 
 El estilo de los iconos sociales se dibuja con Canvas 2D en `apps/web/src/lib/social-art.ts`, siguiendo la paleta y las formas de Berrus. Los PNG facilitados por el propietario conservan su formato original. Las reacciones animadas de la portada son capas SVG en `apps/web/src/components/sticker-fx.tsx`, dibujadas encima de los PNG con esa misma paleta. El movimiento respeta `prefers-reduced-motion`.
 
