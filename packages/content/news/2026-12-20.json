@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-20",
+  "items": [
+    {
+      "subject": "OpenAI",
+      "fact": "publica una prueba de la conjetura de Birch y Swinnerton-Dyer, un problema del milenio",
+      "url": "https://x.com/sama/status/2134459705598894566"
+    },
+    {
+      "subject": "NOCA",
+      "fact": "publica un marco abierto con cinco controles fuera del modelo para agentes de ordenador",
+      "url": "https://x.com/NVIDIAAI/status/2134419454968971293"
+    },
+    {
+      "subject": "Grok Bot",
+      "fact": "exige cubrir costes o permitir entrenar con los datos del usuario",
+      "url": "https://x.com/elonmusk/status/2134430783687499789"
+    }
+  ]
+}
