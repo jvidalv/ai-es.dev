@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "subject": "GPT-Ada",
+      "fact": "construye dos juegos en dos semanas como primer modelo de OpenAI Voyager",
+      "url": "https://x.com/OpenAI/status/2135495906405532006"
+    },
+    {
+      "subject": "Claude 3D Builds",
+      "fact": "entra en beta en Pro, Max y Ultra para describir, simular e imprimir un objeto",
+      "url": "https://x.com/claudeai/status/2135497794446372898"
+    },
+    {
+      "subject": "Mistral Discovery",
+      "fact": "lanza un equipo de investigación abierta con Mistral 5 Flash y Nano de pesos abiertos",
+      "url": "https://x.com/MistralAI/status/2135411818650534072"
+    },
+    {
+      "subject": "Google DeepMind",
+      "fact": "publica un agente de supervisión que inspecciona acciones de IA autónoma antes de ejecutarlas",
+      "url": "https://x.com/GoogleDeepMind/status/2135379373309960493"
+    }
+  ]
+}
