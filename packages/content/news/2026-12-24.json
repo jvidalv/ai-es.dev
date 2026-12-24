@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "subject": "GPT-Ada",
+      "fact": "anima escenas 3D con herramientas profesionales, física simulada y sonido sincronizado",
+      "url": "https://x.com/OpenAI/status/2135793003688288338"
+    },
+    {
+      "subject": "Codex",
+      "fact": "genera y superpone efectos, ambiente, música y voz en estéreo para juegos",
+      "url": "https://x.com/OpenAIDevs/status/2135893530501685493"
+    },
+    {
+      "subject": "Agents API",
+      "fact": "añade tres agentes preconstruidos en beta para diagnóstico de CI, revisión de código y seguridad",
+      "url": "https://x.com/OpenAIDevs/status/2135824420178682339"
+    }
+  ]
+}
