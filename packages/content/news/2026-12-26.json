@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "subject": "Ling-3.3-flash",
+      "fact": "abre pesos MIT: MoE multimodal de 560B (25B activos) y contexto de 1M tokens",
+      "url": "https://x.com/AntLingAGI/status/2136548667024883920"
+    },
+    {
+      "subject": "SpaceX",
+      "fact": "entrena un modelo looped de 3,6 T en unos 20 días con 220.000 GPU GB300",
+      "url": "https://x.com/elonmusk/status/2136508265571721228"
+    },
+    {
+      "subject": "vLLM",
+      "fact": "lanza v0.36.0 con soporte para Qwen4 MoE y Anthropic /v1/messages en Rust",
+      "url": "https://x.com/vllm_project/status/2136428406824976432"
+    }
+  ]
+}
