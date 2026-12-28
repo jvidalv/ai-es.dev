@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-28",
+  "items": [
+    {
+      "subject": "Google AI Studio",
+      "fact": "abre el despliegue gratis desde Claude Code, Codex, Antigravity y OpenCode, en acceso anticipado",
+      "url": "https://x.com/OfficialLoganK/status/2137237622418530322"
+    },
+    {
+      "subject": "Claude Desktop",
+      "fact": "desactiva un test de huella de dispositivo para detectar granjas de cuentas",
+      "url": "https://x.com/addyosmani/status/2137276318526148657"
+    },
+    {
+      "subject": "Perplexity",
+      "fact": "abre DeepSeek V4.1 Flash y Amazon Ergo 1.0 gratis en Mac, Windows y CLI hasta el 31 de enero",
+      "url": "https://x.com/perplexity_ai/status/2137306673471742213"
+    }
+  ]
+}
