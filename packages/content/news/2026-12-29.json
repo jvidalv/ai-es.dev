@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "subject": "Codex Cloud",
+      "fact": "abre previsualización en vivo de apps de iPhone e iPad, sin Xcode, en Plus, Pro y Business",
+      "url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+    },
+    {
+      "subject": "Claude Desktop",
+      "fact": "retira un test antifraude de huella de dispositivo en la app de escritorio",
+      "url": "https://x.com/addyosmani/status/2137717905844519226"
+    },
+    {
+      "subject": "Kimi K3.2 Flash",
+      "fact": "llega a la API con 1M de contexto, imagen y vídeo nativos, a 0,30 $/MTok de entrada",
+      "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682"
+    },
+    {
+      "subject": "MAGI-2",
+      "fact": "publica pesos abiertos: 482B de parámetros (~27B activos) y vídeo 720p con audio nativo",
+      "url": "https://x.com/SandAI_HQ/status/2137579376325886436"
+    }
+  ]
+}
