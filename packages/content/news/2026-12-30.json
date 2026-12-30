@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-30",
+  "items": [
+    {
+      "subject": "Qwen-Audio-4-TTS",
+      "fact": "queda primero en inglés en Provider Voice y Controlled Voice; la API solo está en Aliyun",
+      "url": "https://x.com/ArtificialAnlys/status/2138152552936124831"
+    },
+    {
+      "subject": "Agile Deliberation",
+      "fact": "llega en open source para clasificar imágenes subjetivas con humanos en el bucle",
+      "url": "https://x.com/GoogleAI/status/2137940655716356180"
+    },
+    {
+      "subject": "Claude Desktop",
+      "fact": "retira Umber Finch y descarga Glistening Summit, un segundo fingerprinter remoto",
+      "url": "https://x.com/omeragoldberg/status/2138060760173490359"
+    }
+  ]
+}
