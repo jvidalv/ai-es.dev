@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "subject": "Grok 5",
+      "fact": "abre beta selecta y supera a los frontier en benchmarks de Tesla y SpaceX",
+      "url": "https://x.com/elonmusk/status/2138440381725319215"
+    },
+    {
+      "subject": "Qwen-Image-3.5",
+      "fact": "lanza edición multiturno con RGBA nativo, 10 referencias y 100+ rondas estables",
+      "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281"
+    },
+    {
+      "subject": "Qwen-Audio-4",
+      "fact": "lanza Live full-duplex, ASR en 153 idiomas y TTS controlable en 138",
+      "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687"
+    }
+  ]
+}
