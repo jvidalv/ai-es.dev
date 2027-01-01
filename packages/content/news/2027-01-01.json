@@ -1,0 +1,15 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "subject": "Grok 5",
+      "fact": "supera al resto en benchmarks de ingeniería de SpaceX y Tesla y suma 60 en Artificial Analysis",
+      "url": "https://x.com/SpaceXSI/status/2138737888007487986"
+    },
+    {
+      "subject": "Claude",
+      "fact": "admite dos incidentes de privacidad y audita proveedores y la recogida de datos",
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788"
+    }
+  ]
+}
