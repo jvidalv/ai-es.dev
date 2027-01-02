@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "subject": "Grok 5",
+      "fact": "aclara que se podrá usar en la app, Grok Build y la API para crear modelos propios",
+      "url": "https://x.com/SpaceXSI/status/2139165034978718117"
+    },
+    {
+      "subject": "Arcee",
+      "fact": "libera pesos abiertos de Neo-Lite-Base y Neo-Flash-Base (206B y 426B) con OpenMDW",
+      "url": "https://x.com/arcee_ai/status/2139048862539010536"
+    },
+    {
+      "subject": "AlphaGo Zero",
+      "fact": "se reproduce en 9x9 con 1/105.600 del cómputo y 635K parámetros en 18 minutos en una GPU",
+      "url": "https://x.com/wenhaocha1/status/2139141269091913941"
+    }
+  ]
+}
